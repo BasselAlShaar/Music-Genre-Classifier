@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+venv311/
+.env/
+
+# Dataset
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Audio files
+*.wav
+*.mp3
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
